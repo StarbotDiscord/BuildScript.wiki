@@ -6,6 +6,8 @@ This page doesn't really serve a purpose besides to show all the weird things we
 * A Raspberry Pi 1B (ARMv6l)
 * Lego Mindstorms EV3 "Control Unit" (ARMv5tejl)
 
+**FreeBSD**
+* Raspberry Pi 1B (ARMv6l)
 
 ***
 
