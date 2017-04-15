@@ -6,6 +6,9 @@ This page doesn't really serve a purpose besides to show all the weird things we
 * A Raspberry Pi 1 (ARMv6l)
 * Lego Mindstorms EV3 "Control Unit" (ARMv5tejl)
 
+
+***
+
 Some more normal things, as these are all x86(_64) based
 
 * A MacBook Air 2015
