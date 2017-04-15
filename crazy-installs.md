@@ -1,0 +1,15 @@
+This page doesn't really serve a purpose besides to show all the weird things we have gotten Starbot to run on.
+
+**Debian/Raspbian**
+* A Macintosh Performa 630 (M68k)
+* A Mac Mini G4 (PowerPC)
+* A Raspberry Pi 1 (ARMv6l)
+* Lego Mindstorms EV3 "Control Unit" (ARMv5tejl)
+
+Some more normal things, as these are all x86(_64) based
+
+* A MacBook Air 2015
+* A MacBook Mid-2010
+* A Surface 3
+* A MacBook Pro Early-2011
+* A Dell server
